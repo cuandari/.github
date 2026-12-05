@@ -1,8 +1,7 @@
 # Welcome to Cuandari 👋
 
 <p align="center">
-  <!-- <source media="(prefers-color-scheme: dark)" srcset="https://avatars.githubusercontent.com/u/252919145?s=200&v=4"> -->
-  <img alt="Cuandari Logo featuring a medieval helmet" src="https://storage.googleapis.com/stfsy-cuandari/cuandari-rounded" width="400" height="400" style="border-radius: 50%">
+  <img src="./logo.jpg" alt="Cuandari logo" width="500px" height="500px">
 </p>
 
 ## What is Cuandari?
