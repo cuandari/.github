@@ -23,7 +23,7 @@ The foundational Go library for integrating Cuandari's powerful process manageme
     * **Process Isolation:** Securely run processes with fine-grained resource control.
     * **Filesystem Permissions:** Enforce, for example, read-only access to specific directories or files.
     * **Network Security:** Control network access including connecting to other services or listening on ports.
-* **Repository:** [cuandari/library](https://github.com/cuandari/lib)
+* **Repository:** [cuandari/lib-oss](https://github.com/cuandari/lib-oss)
 
 ### 💻 **Cuandari (Go) CLI**
 A command-line interface tool built on the Cuandari Go library, providing an intuitive way to manage and secure processes directly from your terminal. Ideal for system administrators and developers.
